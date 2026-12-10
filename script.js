@@ -45,19 +45,19 @@ btn.addEventListener("click", async () => {
 
         const weatherCondition = result.current.condition.text;
         if (weatherCondition === "Partly cloudy") {
-            weatherIcon.src = "images1/images/clouds.png";
+            weatherIcon.src = "images1/images/clouds.svg";
         } else if (weatherCondition === "Clear") {
-            weatherIcon.src = "images1/images/clear.png";
+            weatherIcon.src = "images1/images/clear.svg";
         } else if (weatherCondition === "Rain") {
-            weatherIcon.src = "images1/images/rain.png";
+            weatherIcon.src = "images1/images/rain.svg";
         } else if (weatherCondition === "Drizzle") {
-            weatherIcon.src = "images1/images/drizzle.png";
+            weatherIcon.src = "images1/images/drizzle.svg";
         } else if (weatherCondition === "Mist") {
-            weatherIcon.src = "images1/images/mist.png";
+            weatherIcon.src = "images1/images/mist.svg";
         } else if (weatherCondition.toLowerCase().includes("snow")) {
-            weatherIcon.src = "images1/images/snow.png";
+            weatherIcon.src = "images1/images/snow.svg";
         } else {
-            weatherIcon.src = "images1/images/clouds.png";
+            weatherIcon.src = "images1/images/clouds.svg";
         }
 
         document.querySelector(".weather").style.display = "block";
